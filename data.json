@@ -1,13 +1,6 @@
 {
   "SliderImages": [
     {
-      "Id": 3,
-      "Title": "نمایش",
-      "ImagePath": "images/slider/003.jpg",
-      "Order": 2,
-      "IsActive": true
-    },
-    {
       "Id": 4,
       "Title": "ناتا",
       "ImagePath": "images/slider/004.jpg",
@@ -22,5 +15,5 @@
       "IsActive": true
     }
   ],
-  "LastUpdated": "2026-12-24T21:01:08.8552198Z"
+  "LastUpdated": "2026-12-24T21:01:19.6567196Z"
 }
