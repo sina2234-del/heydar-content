@@ -13,7 +13,14 @@
       "ImagePath": "images/slider/004.jpg",
       "Order": 1,
       "IsActive": true
+    },
+    {
+      "Id": 5,
+      "Title": "ناتا",
+      "ImagePath": "images/slider/005.jpg",
+      "Order": 1,
+      "IsActive": true
     }
   ],
-  "LastUpdated": "2026-12-24T21:00:48.864949Z"
+  "LastUpdated": "2026-12-24T21:01:08.8552198Z"
 }
