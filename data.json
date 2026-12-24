@@ -1,0 +1,12 @@
+{
+  "SliderImages": [
+    {
+      "Id": 1,
+      "Title": "لوگو",
+      "ImagePath": "images/slider/001.jpg",
+      "Order": 1,
+      "IsActive": true
+    }
+  ],
+  "LastUpdated": "2026-12-24T13:06:39.4004562Z"
+}
