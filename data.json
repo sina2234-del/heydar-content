@@ -13,7 +13,14 @@
       "ImagePath": "images/slider/002.jpg",
       "Order": 1,
       "IsActive": true
+    },
+    {
+      "Id": 3,
+      "Title": "نمایش",
+      "ImagePath": "images/slider/003.jpg",
+      "Order": 2,
+      "IsActive": true
     }
   ],
-  "LastUpdated": "2026-12-24T20:39:39.5946408Z"
+  "LastUpdated": "2026-12-24T20:40:29.5663128Z"
 }
