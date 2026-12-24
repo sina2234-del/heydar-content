@@ -1,13 +1,6 @@
 {
   "SliderImages": [
     {
-      "Id": 1,
-      "Title": "لوگو",
-      "ImagePath": "images/slider/001.jpg",
-      "Order": 1,
-      "IsActive": true
-    },
-    {
       "Id": 2,
       "Title": "لوگو 1",
       "ImagePath": "images/slider/002.jpg",
@@ -22,5 +15,5 @@
       "IsActive": true
     }
   ],
-  "LastUpdated": "2026-12-24T20:40:29.5663128Z"
+  "LastUpdated": "2026-12-24T20:40:44.534368Z"
 }
