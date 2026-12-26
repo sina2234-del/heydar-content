@@ -38,5 +38,18 @@
   ],
   "NahjLetters": [],
   "NahjHekmats": [],
-  "LastUpdated": "2026-12-26T12:36:41.056472Z"
+  "NavaItems": [
+    {
+      "Id": 1,
+      "Title": "ازل ابد یکتا اسد",
+      "Maddah": "حسین ستوده",
+      "Monasebat": "مناجات با امیرالمومنین",
+      "Type": "نوحه",
+      "AudioPath": "audio/001.m4a",
+      "DownloadUrl": "https://mir1.kashoob.com/dl/audio/202605/128k_17777421494265126968125.mp3?name=%D9%86%D9%85%D8%A7%D9%87%D9%86%DA%AF%20%D8%A7%D8%B2%D9%84%20%D8%A7%D8%A8%D8%AF%20%DB%8C%DA%A9%D8%AA%D8%A7%20%D8%A7%D8%B3%D8%AF",
+      "Description": "",
+      "Order": 1
+    }
+  ],
+  "LastUpdated": "2026-12-26T13:47:20.3298263Z"
 }
